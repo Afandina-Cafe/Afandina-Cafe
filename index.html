@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afandina Cafe</title>
+  <link rel="stylesheet" href="style77.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init('YOUR_EMAILJS_USER_ID');
+    })();
+  </script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="logo-container">
+    <img src="logo.png" alt="Afandina Logo" class="logo">
+    <h1>Afandina Cafe</h1>
+  </div>
+  <div class="nav-bar">
+    <div class="hamburger" id="hamburger">&#9776;</div>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="#menu"><span>🍹</span> القائمة</a>
+      <a href="#branches"><span>📍</span> الفروع</a>
+      <a href="#admin"><span>👤</span> الإدارة</a>
+      <a href="#comments"><span>💬</span> التعليقات</a>
+    </nav>
+  </div>
+</header>
+
+<section id="menu" class="section">
+  <h2>القائمة</h2>
+  <div class="menu-circles">
+    <div class="circle-card" data-items="مشروبات ساخنة">مشروبات ساخنة</div>
+    <div class="circle-card" data-items="القهوة">القهوة</div>
+    <div class="circle-card" data-items="آيس كوفي">آيس كوفي</div>
+    <div class="circle-card" data-items="فرابيه">فرابيه</div>
+    <div class="circle-card" data-items="ميلك شيك">ميلك شيك</div>
+    <div class="circle-card" data-items="مشروبات غازية">مشروبات غازية</div>
+    <div class="circle-card" data-items="عصائر">عصائر</div>
+    <div class="circle-card" data-items="كوكتيلات">كوكتيلات</div>
+    <div class="circle-card" data-items="مشروبات مثلجة">مشروبات مثلجة</div>
+    <div class="circle-card" data-items="حلويات">حلويات</div>
+    <div class="circle-card" data-items="إضافات">إضافات</div>
+  </div>
+  <div id="menu-items"></div>
+</section>
+
+<section id="branches" class="section">
+  <h2>الفروع</h2>
+  <div class="cards-container">
+    <div class="card"><h3>الفرع الأول</h3><p>5 شارع البورصة التجارية القديمة – المنشية – الإسكندرية</p><p>📞 <a href="tel:01200930069">01200930069</a></p></div>
+    <div class="card"><h3>الفرع الثاني</h3><p>5 شارع سكر متفرع من شارع فؤاد – الإسكندرية</p><p>📞 <a href="tel:01200776377">01200776377</a></p></div>
+    <div class="card"><h3>الفرع الثالث</h3><p>15 شارع الشهداء – محطة الرمل – الإسكندرية</p><p>📞 <a href="tel:01008942771">01008942771</a></p></div>
+  </div>
+</section>
+
+<section id="admin" class="section">
+  <h2>الإدارة</h2>
+  <div class="cards-container">
+    <div class="card"><h3>Mr / Afandina</h3><p>📞 01200930069</p><p>📞 01008942771</p></div>
+    <div class="card"><h3>Mr / Seif Afandina</h3><p>📞 01226002282</p><p>📞 01068539877</p></div>
+    <div class="card"><h3>Mr / Zain Afandina</h3><p>📞 01200776377</p></div>
+  </div>
+</section>
+
+<section id="comments" class="section">
+  <h2>التعليقات</h2>
+  <div class="comment-card">
+    <form id="comment-form">
+      <input type="text" id="name" placeholder="اسمك" required>
+      <textarea id="comment" placeholder="اكتب تعليقك" required></textarea>
+      <button type="submit">إرسال التعليق</button>
+    </form>
+    <p id="comment-message" style="color:green;"></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="contact-circles">
+    <a href="tel:01200930069" class="circle orange">01200930069</a>
+    <a href="tel:01200776377" class="circle orange">01200776377</a>
+    <a href="tel:01226002282" class="circle orange">01226002282</a>
+    <a href="tel:01068539877" class="circle vodafone">01068539877</a>
+    <a href="tel:01008942771" class="circle vodafone">01008942771</a>
+  </div>
+  <img src="logo.png" alt="Logo" class="footer-logo">
+  <p>جميع الحقوق محفوظة Afandina Cafe 2026 ©</p>
+</footer>
+
+<script src="script77.js"></script>
+</body>
+</html>
